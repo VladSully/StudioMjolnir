@@ -43,3 +43,31 @@ Preview of the upcoming update:
 
 - No Harmony dependency
 - Standalone application
+
+
+
+
+
+## Quick Installation
+
+### 1. Download Studio Mjolnir
+
+Download the latest release from GitHub or Nexus Mods.
+
+### 2. Launch Studio Mjolnir
+
+Run:
+
+Mjolnir.exe
+
+### 3. Install the ScanMjolnir Module
+
+Copy the ScanMjolnir folder into your Bannerlord Modules directory:
+
+Mount & Blade II Bannerlord/Modules/
+
+### 4. Start Bannerlord
+
+Launch the game and enable ScanMjolnir in the launcher module list.
+
+You are now ready to create, export and import custom characters, FaceKeys and troop trees.
