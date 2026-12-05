@@ -62,6 +62,8 @@ Mjolnir.exe
 
 ### 3. Install the ScanMjolnir Module
 
+Download the ScanMjolnir module from Nexus Mods
+
 Copy the ScanMjolnir folder into your Bannerlord Modules directory:
 
 Mount & Blade II Bannerlord/Modules/
@@ -71,3 +73,7 @@ Mount & Blade II Bannerlord/Modules/
 Launch the game and enable ScanMjolnir in the launcher module list.
 
 You are now ready to create, export and import custom characters, FaceKeys and troop trees.
+
+
+
+© 2026 VladSully. All rights reserved. Free to download and use.
