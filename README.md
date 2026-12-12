@@ -1,21 +1,36 @@
 # Studio Mjolnir
 
-Custom Character, FaceKey & Troop Tree Editor for Mount & Blade II: Bannerlord.
+### Character, FaceKey & Troop Tree Editor for Mount & Blade II: Bannerlord
 
-📥 Download on Nexus Mods:
-https://www.nexusmods.com/mountandblade2bannerlord/mods/14889
+**Studio Mjolnir** is a character creation and troop editing environment designed to make modding Mount & Blade II: Bannerlord more accessible.
 
-## Upcoming Update Preview
+The project consists of two complementary components:
 
-The next Studio Mjolnir update introduces a redesigned interface, improved architecture and a more coherent workflow between character creation, troop tree editing and project management.
+- **Studio Mjolnir:** A standalone Windows application for creating and customizing characters, editing FaceKeys, managing character presets, and designing custom troop trees.
 
-Preview of the upcoming update:
+- **ScanMjolnir:** A companion Bannerlord module that connects the application to the game, allowing players to import their creations and export their in-game characters.
 
-![Upcoming Studio Mjolnir Update](main-menu-preview.png)
+Together, these components provide a workflow between character creation, data editing, and in-game integration.
+
+Studio Mjolnir is designed for both beginners and experienced modders, offering an accessible alternative to manually editing game files while retaining advanced customization possibilities.
 
 ---
 
+## 📥 Download
 
+[Download Studio Mjolnir on Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/14889)
+
+---
+
+## Studio Mjolnir v1.1 - Interface & Architecture Update
+
+Version 1.1 introduced a redesigned interface, improved application architecture, and a more coherent workflow between character creation, troop tree editing, and project management.
+
+These improvements are already included in the current release.
+
+### Version 1.1 Screenshots
+
+![Studio Mjolnir - Main Menu Preview](main-menu-preview.png)
 
 ---
 
@@ -42,11 +57,9 @@ Preview of the upcoming update:
 ### Compatibility
 
 - No Harmony dependency
-- Standalone application
+- Standalone Windows application
 
-
-
-
+---
 
 ## Quick Installation
 
@@ -56,24 +69,30 @@ Download the latest release from GitHub or Nexus Mods.
 
 ### 2. Launch Studio Mjolnir
 
+Extract the downloaded application archive.
+
 Run:
 
-Mjolnir.exe
+`Mjolnir.exe`
 
 ### 3. Install the ScanMjolnir Module
 
-Download the ScanMjolnir module from Nexus Mods
+Download the ScanMjolnir module from Nexus Mods.
 
-Copy the ScanMjolnir folder into your Bannerlord Modules directory:
+Extract the archive and copy the `ScanMjolnir` folder into your Bannerlord Modules directory:
 
-Mount & Blade II Bannerlord/Modules/
+`Mount & Blade II Bannerlord/Modules/`
 
 ### 4. Start Bannerlord
 
-Launch the game and enable ScanMjolnir in the launcher module list.
+Launch Mount & Blade II: Bannerlord.
+
+Enable **ScanMjolnir** in the launcher module list.
 
 You are now ready to create, export and import custom characters, FaceKeys and troop trees.
 
+---
 
+© 2026 VladSully. All rights reserved.
 
-© 2026 VladSully. All rights reserved. Free to download and use.
+Free to download and use.
